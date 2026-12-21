@@ -26,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 - Remove OHSU-specific deployment files. (RFS-321)
+- Remove unused Spring Data REST dependency (CIS-3968)
 
 ## [0.1.0] - 2026-06-30
 
